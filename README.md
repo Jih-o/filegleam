@@ -1,8 +1,10 @@
-# FileGleam
+# <img src="docs/filegleam-logo.png" width="38" height="38" alt="" align="absmiddle"> FileGleam
 
 Windows 11 x64용 파일 검색 앱입니다. C++20과 Win32로 작성했습니다. `dist\FileGleam.exe`를 실행하면 입력창이 열리고, 닫은 뒤에는 시스템 트레이에서 대기합니다.
 
 ![FileGleam에서 브랜드 관련 폴더와 파일을 검색한 실제 화면](docs/filegleam-demo.png)
+
+**[FileGleam.exe 바로 다운로드 (Windows 11 x64)](https://github.com/Jih-o/filegleam/releases/download/v0.3.10/FileGleam.exe)**
 
 검색창은 Windows 테마, 투명 효과, 애니메이션 설정을 따릅니다. 돋보기를 드래그하면 창을 옮길 수 있습니다.
 
