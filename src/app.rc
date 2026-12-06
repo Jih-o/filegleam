@@ -1,0 +1,29 @@
+#include <windows.h>
+#include "resource.h"
+
+#ifdef FILEGLEAM_CUSTOM_ICON
+IDI_PALETTE ICON "../build/custom-app.ico"
+#endif
+1 RT_MANIFEST "FileGleam.manifest"
+
+1 VERSIONINFO
+ FILEVERSION 0,3,10,0
+ PRODUCTVERSION 0,3,10,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "FileGleam"
+            VALUE "ProductName", "FileGleam"
+            VALUE "FileVersion", "0.3.10"
+            VALUE "OriginalFilename", "FileGleam.exe"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
